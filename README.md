@@ -20,7 +20,7 @@ This dashboard addresses these challenges by:
 
 3- Dashboard Preview
 
-(Insert your dashboard screenshot here)
+(https://github.com/sakshyy14/European-banking-dashboard/blob/main/Snapshot%20of%20European%20banking%20dashboard.png)
 
 4- Dashboard Features
 
